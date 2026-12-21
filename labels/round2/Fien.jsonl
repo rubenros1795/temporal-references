@@ -101,3 +101,4 @@
 {"item_id": "R096", "coder": "Fien", "time": "2026-12-21 10:02:16", "codebook": "01b7e117", "round": "2", "analogy": "no", "direction": "", "kind": "", "past": "", "unsure": false, "note": ""}
 {"item_id": "R097", "coder": "Fien", "time": "2026-12-21 10:03:13", "codebook": "01b7e117", "round": "2", "analogy": "yes", "direction": "similarity", "kind": "series", "past": "", "unsure": true, "note": ""}
 {"item_id": "R098", "coder": "Fien", "time": "2026-12-21 10:04:28", "codebook": "01b7e117", "round": "2", "analogy": "yes", "direction": "rupture", "kind": "series", "past": "", "unsure": true, "note": ""}
+{"item_id": "R099", "coder": "Fien", "time": "2026-12-21 10:04:50", "codebook": "01b7e117", "round": "2", "analogy": "no", "direction": "", "kind": "", "past": "", "unsure": false, "note": ""}
